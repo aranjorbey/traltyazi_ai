@@ -1,0 +1,9 @@
+0 ms Hazir Yama / Sozluk Klasoru
+================================
+Oynadiginiz oyunun hazir Ingilizce -> Turkce ceviri dosyasi varsa buraya atabilirsiniz.
+Desteklenen formatlar:
+  1) .json dosyasi: {"English line": "Turkce ceviri", ...}
+  2) .txt dosyasi: Her satirda TAB veya '||' ile ayrilmis: English line || Turkce ceviri
+
+Burada bulunan replikler internete gitmeden 0 ms hizda ve sifir API kotasiyla gosterilir.
+Klasor bos kalabilir; zorunlu degildir.

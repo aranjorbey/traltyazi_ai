@@ -1,0 +1,3 @@
+# Anahtar dosyasi: asagidaki satirin yerine API anahtarinizi yazin (sk-ant-...).
+# Ikinci satira istege bagli model adi yazilabilir (bos birakirsaniz claude-haiku-5-5 kullanilir).
+BURAYA_ANAHTARI_YAPISTIRIN

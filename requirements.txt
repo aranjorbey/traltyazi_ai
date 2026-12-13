@@ -1,0 +1,4 @@
+mss
+winocr
+Pillow
+deep-translator

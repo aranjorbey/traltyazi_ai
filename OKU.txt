@@ -1,0 +1,18 @@
+ANLIK OYUN CEVIRMENI - KISA KULLANIM (v9.9)
+
+Kisayollar:  F6 = Elle tum ekrani oku (kitap / ozel not icin)
+             F7 = Sadece alt yazi modu (menu/tabela tarama)
+             F8 = ceviri ac/kapa   F9 = alt yazi ac/kapa   F10 = cikis
+
+HIBRIT GEMINI MODU (ONERILEN)
+1) aistudio.google.com/apikey adresinden ucretsiz anahtari kopyalayin.
+2) Paneldeki "Anahtar Gir" butonuna basip yapistirin ve Tamam deyin.
+3) "2 · Gemini Hibrit" seciliyken:
+   - Diyalog alt yazilari -> Gemini (dogal gunluk Turkce + bozuk OCR onarimi)
+   - Menu, harita, telefon ve HUD -> 0.08 sn Sozluk + Google (kotasiz, aninda, eksiksiz)
+Bu sayede ucretsiz Gemini kotasi %85 korunur ve 429 limitine neredeyse hic takilmaz.
+
+v9.9 YENILIKLER
+- Hibrit Mod eklendi (Altyazi=Gemini/Claude, Menu/HUD=Hizli Sozluk+Google).
+- Gemini gecici limite duserse oyun sozlugu (RECENTER->MERKEZLE, LOADOUT->EKIPMAN) artik devreye girer.
+- Kontrol paneli sadelestirildi ve secenek isimleri netlestirildi.

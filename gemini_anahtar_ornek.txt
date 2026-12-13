@@ -1,0 +1,4 @@
+# Gemini anahtari: dosyanin adini gemini_anahtar.txt yapin, asagidaki satirin yerine anahtarinizi yapistirin.
+# Anahtari aistudio.google.com adresinden "Get API key" ile ucretsiz alabilirsiniz.
+# Ikinci satira (istege bagli) model adi yazabilirsiniz; bos birakirsaniz program uygun flash-lite modelini kendisi secer.
+BURAYA_ANAHTARI_YAPISTIRIN

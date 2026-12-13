@@ -1,0 +1,6 @@
+KURULUM (3 adim)
+1) Bu zip'i bir klasore cikarin (sag tik > Tumunu ayikla).
+2) BASLAT.bat dosyasina cift tiklayin. Ilk seferde paketleri kendisi yukler.
+3) Paneldeki "Anahtar Gir" butonundan ucretsiz Gemini anahtarinizi girin. Cikis: F10.
+
+Surum: v9.9 (Hibrit Mod).
